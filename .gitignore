@@ -1,0 +1,27 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+
+predictions_*/
+*.tif
+*.tiff
+*.tfw
+*.ovr
+*.aux.xml
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qmd
+*.gpkg
+*.geojson
+*.dat
+._tmp_*
+
+# Chan file trong so .pth khi push thuong (se up rieng len muc Releases)
+checkpoints_*/
+*.pth
+*.pt

@@ -1,0 +1,10 @@
+torch
+torchvision
+segmentation-models-pytorch
+timm
+rasterio
+geopandas
+shapely
+opencv-python
+numpy
+tqdm

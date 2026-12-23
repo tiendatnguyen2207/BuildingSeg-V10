@@ -1,0 +1,52 @@
+=== TRAIN V10 LOG (2026-12-23 19:17:24) ===
+[DEVICE] NVIDIA GeForce RTX 3050 Laptop GPU (4.0 GB VRAM) | Batch=2 x Accum=8
+[STATS V9] p98=[234.0, 234.0, 233.0] | ref_gsd_cm=10.51
+[FULL DATA] Cũ: Train=4072, Val=518 | Ninh Bình (NinhBinh_*): Train=581 (x3), Val=78
+[TỔNG TRAIN] 5815 ảnh/epoch (dùng 100% dữ liệu)
+
+==================================================================================================
+FINE-TUNE V10 (FULL 100% DATA): Unet + tu-convnext_tiny + scse
+  Khởi tạo V9  : D:\DULIEUCANTHIET\vscode2\checkpoints_v9\best_convnext_v9.pth
+  Lưu V10 mới  : D:\DULIEUCANTHIET\vscode2\checkpoints_v10\best_convnext_v10.pth
+  Tổng Train   : 5815 ảnh/epoch | Batch=2 x Accum=8 | FreezeBN=True
+  LR(Enc=1.0e-05, Dec=2.5e-05) | Epochs=8 | Patience=3
+==================================================================================================
+[Ep 00 - Mốc V9] Val_NB: IoU=0.6162 (F1=0.7625) | Val_Cu: IoU=0.8435 (F1=0.9151) | TB=0.7299 | Giữ Val_Cu >= 0.8235
+--------------------------------------------------------------------------------------------------
+[Ep 01/8] 703.0s | LR_dec=1.25e-05 | TrLoss=0.0716 | Val_NB: IoU=0.7803 F1=0.8766 | Val_Cu: IoU=0.9472 F1=0.9729 | TB=0.8637 <-- BEST SAVED
+[Ep 02/8] 616.0s | LR_dec=2.50e-05 | TrLoss=0.0456 | Val_NB: IoU=0.7994 F1=0.8885 | Val_Cu: IoU=0.9468 F1=0.9727 | TB=0.8731 <-- BEST SAVED
+[Ep 03/8] 614.8s | LR_dec=2.39e-05 | TrLoss=0.0418 | Val_NB: IoU=0.8326 F1=0.9086 | Val_Cu: IoU=0.9463 F1=0.9724 | TB=0.8894 <-- BEST SAVED
+[Ep 04/8] 612.4s | LR_dec=2.10e-05 | TrLoss=0.0291 | Val_NB: IoU=0.8393 F1=0.9126 | Val_Cu: IoU=0.9438 F1=0.9711 | TB=0.8916 <-- BEST SAVED
+[Ep 05/8] 613.1s | LR_dec=1.67e-05 | TrLoss=0.0285 | Val_NB: IoU=0.8393 F1=0.9126 | Val_Cu: IoU=0.9433 F1=0.9708 | TB=0.8913
+[Ep 06/8] 612.8s | LR_dec=1.20e-05 | TrLoss=0.0255 | Val_NB: IoU=0.8566 F1=0.9228 | Val_Cu: IoU=0.9457 F1=0.9721 | TB=0.9011 <-- BEST SAVED
+[Ep 07/8] 665.1s | LR_dec=7.75e-06 | TrLoss=0.0221 | Val_NB: IoU=0.8532 F1=0.9208 | Val_Cu: IoU=0.9448 F1=0.9716 | TB=0.8990
+[Ep 08/8] 622.1s | LR_dec=4.80e-06 | TrLoss=0.0224 | Val_NB: IoU=0.8542 F1=0.9214 | Val_Cu: IoU=0.9479 F1=0.9733 | TB=0.9011
+[XONG tu-convnext_tiny] Val_NB: 0.6162 -> 0.8566 | Val_Cu: 0.8435 -> 0.9457 -> D:\DULIEUCANTHIET\vscode2\checkpoints_v10\best_convnext_v10.pth
+
+==================================================================================================
+FINE-TUNE V10 (FULL 100% DATA): Unet + mit_b2 + scse
+  Khởi tạo V9  : D:\DULIEUCANTHIET\vscode2\checkpoints_v9\best_mit_b2_v9.pth
+  Lưu V10 mới  : D:\DULIEUCANTHIET\vscode2\checkpoints_v10\best_mit_b2_v10.pth
+  Tổng Train   : 5815 ảnh/epoch | Batch=2 x Accum=8 | FreezeBN=True
+  LR(Enc=1.0e-05, Dec=2.5e-05) | Epochs=8 | Patience=3
+==================================================================================================
+[Ep 00 - Mốc V9] Val_NB: IoU=0.7894 (F1=0.8823) | Val_Cu: IoU=0.8676 (F1=0.9291) | TB=0.8285 | Giữ Val_Cu >= 0.8476
+--------------------------------------------------------------------------------------------------
+[Ep 01/8] 682.2s | LR_dec=1.25e-05 | TrLoss=0.0740 | Val_NB: IoU=0.8187 F1=0.9003 | Val_Cu: IoU=0.9322 F1=0.9649 | TB=0.8754 <-- BEST SAVED
+[Ep 02/8] 682.1s | LR_dec=2.50e-05 | TrLoss=0.0605 | Val_NB: IoU=0.8401 F1=0.9131 | Val_Cu: IoU=0.9280 F1=0.9627 | TB=0.8841 <-- BEST SAVED
+[Ep 03/8] 681.7s | LR_dec=2.39e-05 | TrLoss=0.0542 | Val_NB: IoU=0.8373 F1=0.9114 | Val_Cu: IoU=0.9310 F1=0.9642 | TB=0.8841 <-- BEST SAVED
+[Ep 04/8] 682.9s | LR_dec=2.10e-05 | TrLoss=0.0510 | Val_NB: IoU=0.8482 F1=0.9179 | Val_Cu: IoU=0.9258 F1=0.9615 | TB=0.8870 <-- BEST SAVED
+[Ep 05/8] 682.6s | LR_dec=1.67e-05 | TrLoss=0.0455 | Val_NB: IoU=0.8573 F1=0.9232 | Val_Cu: IoU=0.9311 F1=0.9643 | TB=0.8942 <-- BEST SAVED
+
+[BACKUP] Đã lưu dự phòng Ep 5 -> D:\DULIEUCANTHIET\vscode2\checkpoints_v10\best_mit_b2_v10_ep5_backup.pth
+==================================================================================================
+RESUME MIT-B2 V10: Ep 6 -> 8 | Batch=1 x Accum=16 (Chống OOM)
+  Nạp từ Ep 5 | Best hiện tại: Val_NB=0.8573 | Val_Cu=0.9311 | TB=0.8942
+==================================================================================================
+[Ep 06/8] 874.3s | LR_dec=1.20e-05 | TrLoss=0.0437 | Val_NB: IoU=0.8593 F1=0.9243 | Val_Cu: IoU=0.9296 F1=0.9635 | TB=0.8944 <-- BEST SAVED
+[Ep 07/8] 857.1s | LR_dec=7.75e-06 | TrLoss=0.0402 | Val_NB: IoU=0.8658 F1=0.9281 | Val_Cu: IoU=0.9264 F1=0.9618 | TB=0.8961 <-- BEST SAVED
+[Ep 08/8] 837.7s | LR_dec=4.80e-06 | TrLoss=0.0401 | Val_NB: IoU=0.8653 F1=0.9278 | Val_Cu: IoU=0.9283 F1=0.9628 | TB=0.8968 <-- BEST SAVED
+==================================================================================================
+[HOÀN TẤT MIT-B2 V10] Best cuối: Val_NB=0.8653 | Val_Cu=0.9283 | TB=0.8968
+File model chốt -> D:\DULIEUCANTHIET\vscode2\checkpoints_v10\best_mit_b2_v10.pth
+==================================================================================================
